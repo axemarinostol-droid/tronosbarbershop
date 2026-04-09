@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galería de Estilos | Tronos</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .grid-galeria {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            padding: 20px 0;
+        }
+        .grid-galeria img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            border: 1px solid #333;
+            transition: 0.4s;
+        }
+        .grid-galeria img:hover {
+            border-color: var(--dorado);
+            transform: scale(1.02);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo"><h1>TRONOS</h1></div>
+            <div class="nav-links">
+                <a href="index.html">Inicio</a>
+                <a href="servicios.html">Servicios</a>
+                <a href="barberos.html">Barberos</a>
+                <a href="galeria.html">Galería</a>
+                <a href="ayuda.html">Ayuda</a>
+            </div>
+            <a href="reserva.html" class="btn-reserva-online">Reserva Online</a>
+        </nav>
+    </header>
+
+    <section class="section">
+        <h2 style="margin-top: 80px;">Trabajos Realizados</h2>
+        <div class="grid-galeria">
+            <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?q=80&w=600" alt="Estilo Mid Fade">
+            <img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?q=80&w=800" alt="Perfilado de Barba">
+            <img src="https://images.unsplash.com/photo-1517832606299-7ae9b720a186?q=80&w=600" alt="Corte 3">
+            <img src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?q=80&w=600" alt="Corte 4">
+        </div>
+    </section>
+</body>
+</html>

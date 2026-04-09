@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reserva Online | Tronos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo"><h1>TRONOS</h1></div>
+            <div class="nav-links">
+                <a href="index.html">Inicio</a>
+                <a href="servicios.html">Servicios</a>
+                <a href="barberos.html">Barberos</a>
+                <a href="galeria.html">Galería</a>
+                <a href="ayuda.html">Ayuda</a>
+            </div>
+        </nav>
+    </header>
+
+    <section class="section">
+        <h2 style="margin-top: 80px;">Reserva tu Cita</h2>
+        <div class="reserva-form">
+            <form id="main-reserva-form">
+                <label>1. Servicio</label>
+                <select id="serv" required>
+                    <option>Corte Degradado (S/ 20)</option>
+                    <option>Corte Clásico (S/ 15)</option>
+                    <option>Corte + Barba (S/ 30)</option>
+                </select>
+
+                <label>2. Barbero</label>
+                <select id="barb">
+                    <option>Cualquier Barbero</option>
+                    <option>Steven Torres</option>
+                    <option>Diego Guardia</option>
+                    <option>Jhon Canovas</option>
+                </select>
+
+                <div class="grid-reserva">
+                    <div><label>3. Fecha</label><input type="date" id="date" required></div>
+                    <div><label>4. Hora</label><input type="time" id="time" required></div>
+                </div>
+
+                <button type="submit" class="btn-confirmar">Confirmar Reserva</button>
+            </form>
+            <div id="status" style="margin-top: 20px; text-align: center; font-weight: bold;"></div>
+        </div>
+    </section>
+
+    <script>
+        document.getElementById('main-reserva-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const status = document.getElementById('status');
+            status.innerHTML = "Procesando reserva...";
+            status.style.color = "#d4af37";
+            
+            setTimeout(() => {
+                status.innerHTML = "¡Reserva confirmada! Te esperamos.";
+                status.style.color = "#00ff00";
+                e.target.reset();
+            }, 1500);
+        });
+    </script>
+</body>
+</html>
